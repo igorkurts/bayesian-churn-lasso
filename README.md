@@ -1,18 +1,17 @@
-# Customer Churn Analysis in Telecommunications: A Bayesian Approach
+# Bayesian customer churn analysis
 
-## Overview
- This repository documents our journey in creating a robust and insightful churn prediction model for the telecommunications sector.
+[Read the full analysis](https://igorkurts.github.io/bayesian-churn-lasso/) (rendered from `bayesian-churn-analysis.Rmd`).
 
-## Repository Contents
-- **Analytical Notebooks**: Comprehensive R Markdown detailing the steps of Bayesian modeling.
-- **Data**: Dataset from the `modeldata` package, utilized for churn analysis.
-- **Visualizations**: Insightful charts and visualizations derived from the model outputs.
+An analysis of telecom customer churn using Bayesian logistic regression in Stan and the artificial `mlc_churn` dataset from the R `modeldata` package.
 
-## Key Objectives and Methodology
-- **Model Refinement**: Incorporating LASSO priors and removing irrelevant variables to improve model accuracy and focus.
-- **Diagnostic Analysis**: Conducting thorough diagnostics including Effective Sample Size (ESS), Rhat, and Leave-One-Out Cross-Validation (LOO) to ensure model reliability and validity.
-- **Performance Enhancement**: Achieving significant improvements in computational efficiency and predictive accuracy with the final model iteration.
+The notebook compares a baseline model, a model with LASSO priors and a reduced model. It reports posterior estimates, effective sample size, R-hat, leave-one-out cross-validation and predictive performance.
 
-## Results and Insights
-Our final model demonstrates the critical importance of an international plan, total credits charged, and customer service calls in predicting customer churn. The application of Bayesian methods, coupled with strategic model enhancements, has led to a powerful analytical tool for understanding customer behavior in the telecom industry.
+## Files
 
+- `bayesian-churn-analysis.Rmd` — source notebook with models and diagnostics.
+- `index.html` — rendered analysis for GitHub Pages.
+- `LICENSE` — MIT license.
+
+## Reproducing the notebook
+
+Use R and RStudio or the `rmarkdown` package, with `rstan`, `modeldata`, `ggplot2`, `heatmaply`, `loo` and `bayesplot` installed. Rendering runs the Stan models and requires a working Stan compiler toolchain.
